@@ -2,7 +2,7 @@
    Adhya Consultancy — interactions
    ========================================================= */
 
-const CONTACT_EMAIL = "hello@adhyaconsultancy.com";
+const CONTACT_EMAIL = "adhyaconsultancyservices@gmail.com";
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ---------- Header & mobile navigation ---------- */

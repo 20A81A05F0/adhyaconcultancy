@@ -24,11 +24,11 @@ Then visit `http://localhost:8000`.
 
 ## Customise before publishing
 
-1. **Replace the contact details.** The email and phone number are placeholders:
-   - `hello@adhyaconsultancy.com`
-   - `+91 98765 43210`
+1. **Contact details.** These are set to the live business details:
+   - `adhyaconsultancyservices@gmail.com`
+   - `+91 9618086078`
 
-   Update them in `index.html` (header, contact section, footer and structured data) and in `CONTACT_EMAIL` near the top of `script.js`.
+   If they change, update them in `index.html` (contact section, footer and structured data) and in `CONTACT_EMAIL` near the top of `script.js`.
 
 2. **Connect the enquiry form to a backend (optional).** The current form opens the visitor's email client through a `mailto:` link. To collect enquiries directly, replace that submit handler in `script.js` with a request to a form service such as Formspree, Basin or your own API.
 
